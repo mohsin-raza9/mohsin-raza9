@@ -1,22 +1,22 @@
-<!-- Profile README of Ali Sulman (alisulmanpro) — Full-Stack AI Developer -->
+<!-- Profile README of Mohsin Raza (alisulmanpro) — Full-Stack AI Developer -->
 
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ali Sulman — Full-Stack AI Developer | Next.js, FastAPI, Python ML" />
+  <img src="assets/header.svg" width="100%" alt="Mohsin Raza — Full-Stack AI Developer | Next.js, FastAPI, Python ML" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Ali Sulman</h1>
+<h1 align="center">Hi 👋, I'm Mohsin Raza</h1>
 <h3 align="center">Full-Stack AI Developer from Pakistan — AI Agents, RAG Chatbots &amp; AI-powered web apps with Next.js, FastAPI &amp; Python</h3>
 
 <p align="center">
-  <img src="assets/typing.svg" width="700" alt="Ali Sulman: Full-Stack AI Developer, Next.js frontends, FastAPI and Django backends, Machine Learning" />
+  <img src="assets/typing.svg" width="700" alt="Mohsin Raza: Full-Stack AI Developer, Next.js frontends, FastAPI and Django backends, Machine Learning" />
 </p>
 
 <p align="center">
-  <a href="https://alisulmanpro.vercel.app"><img src="https://img.shields.io/badge/Portfolio-alisulmanpro.vercel.app-234536?style=for-the-badge&logo=vercel&logoColor=white" alt="Ali Sulman's portfolio" /></a>
-  <a href="https://linkedin.com/in/ali-sulman-077682374/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Sulman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Ali Sulman on LinkedIn" /></a>
-  <a href="https://x.com/alisulmanpro"><img src="https://img.shields.io/badge/X-@alisulmanpro-000000?style=for-the-badge&logo=x&logoColor=white" alt="Ali Sulman on X" /></a>
-  <a href="https://instagram.com/alisu_1470/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ali Sulman on Instagram" /></a>
-  <a href="mailto:alisulmanpro1470@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ali Sulman" /></a>
+  <a href="https://mohsin-raza-developer.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-alisulmanpro.vercel.app-234536?style=for-the-badge&logo=vercel&logoColor=white" alt="Mohsin Raza's portfolio" /></a>
+  <a href="https://linkedin.com/in/ali-sulman-077682374/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Sulman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Mohsin Raza on LinkedIn" /></a>
+  <a href="https://x.com/alisulmanpro"><img src="https://img.shields.io/badge/X-@alisulmanpro-000000?style=for-the-badge&logo=x&logoColor=white" alt="Mohsin Raza on X" /></a>
+  <a href="https://instagram.com/alisu_1470/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Mohsin Raza on Instagram" /></a>
+  <a href="mailto:alisulmanpro1470@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mohsin Raza" /></a>
 </p>
 
 <p align="center">
@@ -30,22 +30,22 @@
 ## 🌐 My Portfolio
 
 <p align="center">
-  <a href="https://alisulmanpro.vercel.app">
-    <img src="assets/portfolio-hero.jpg" width="100%" alt="Hero section of Ali Sulman's portfolio: 'I turn data into products people use', with his photo in front of a 3D neural sphere" />
+  <a href="https://mohsin-raza-developer.vercel.app/">
+    <img src="assets/portfolio-hero.jpg" width="100%" alt="Hero section of Mohsin Raza's portfolio: 'I turn data into products people use', with his photo in front of a 3D neural sphere" />
   </a>
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://alisulmanpro.vercel.app">alisulmanpro.vercel.app</a></b> — React + TypeScript, animated with Framer Motion
+  <b>👉 <a href="https://mohsin-raza-developer.vercel.app/">alisulmanpro.vercel.app</a></b> — React + TypeScript, animated with Framer Motion
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🧠 About Me
 
-<img align="right" src="assets/about.svg" width="460" alt="Animated code editor introducing Ali Sulman" />
+<img align="right" src="assets/about.svg" width="460" alt="Animated code editor introducing Mohsin Raza" />
 
-I'm **Ali Sulman** (`alisulmanpro`), a **Full-Stack AI Developer** from Pakistan building **AI agents**, **RAG chatbots** and AI-powered web apps with Next.js, FastAPI and Python — from data pipelines and ML models to production-ready products.
+I'm **Mohsin Raza** (`alisulmanpro`), a **Full-Stack AI Developer** from Pakistan building **AI agents**, **RAG chatbots** and AI-powered web apps with Next.js, FastAPI and Python — from data pipelines and ML models to production-ready products.
 
 - 🏢 **Junior Software Engineer** at **Pakistan Artificial Intelligence Lab**
 - 🤖 Building ML systems and deploying them as real-time **FastAPI** services
@@ -80,10 +80,10 @@ I'm **Ali Sulman** (`alisulmanpro`), a **Full-Stack AI Developer** from Pakistan
 ## 📌 Featured Gists
 
 <p align="center">
-  <a href="https://gist.github.com/alisulmanpro/273f14d3ec063963755b7a6e33e97f91"><img src="https://github.com/user-attachments/assets/c32e5cde-1b42-4baa-863d-283649e18c9f" width="49%" alt="Featured gist by Ali Sulman" /></a>
-  <a href="https://gist.github.com/alisulmanpro/7dd76433e34987b850cd005484b928eb"><img src="https://github.com/user-attachments/assets/6bb1f790-5a2d-4de0-8b33-da4fefdf6b8c" width="49%" alt="Featured gist by Ali Sulman" /></a>
-  <a href="https://gist.github.com/alisulmanpro/273f14d3ec063963755b7a6e33e97f91"><img src="https://github.com/user-attachments/assets/736e27bb-e7d4-4268-ad17-191407a668e5" width="49%" alt="Featured gist by Ali Sulman" /></a>
-  <a href="https://gist.github.com/alisulmanpro/7dd76433e34987b850cd005484b928eb"><img src="https://github.com/user-attachments/assets/fad2ca29-ce30-4108-bde5-b307b093b272" width="49%" alt="Featured gist by Ali Sulman" /></a>
+  <a href="https://gist.github.com/alisulmanpro/273f14d3ec063963755b7a6e33e97f91"><img src="https://github.com/user-attachments/assets/c32e5cde-1b42-4baa-863d-283649e18c9f" width="49%" alt="Featured gist by Mohsin Raza" /></a>
+  <a href="https://gist.github.com/alisulmanpro/7dd76433e34987b850cd005484b928eb"><img src="https://github.com/user-attachments/assets/6bb1f790-5a2d-4de0-8b33-da4fefdf6b8c" width="49%" alt="Featured gist by Mohsin Raza" /></a>
+  <a href="https://gist.github.com/alisulmanpro/273f14d3ec063963755b7a6e33e97f91"><img src="https://github.com/user-attachments/assets/736e27bb-e7d4-4268-ad17-191407a668e5" width="49%" alt="Featured gist by Mohsin Raza" /></a>
+  <a href="https://gist.github.com/alisulmanpro/7dd76433e34987b850cd005484b928eb"><img src="https://github.com/user-attachments/assets/fad2ca29-ce30-4108-bde5-b307b093b272" width="49%" alt="Featured gist by Mohsin Raza" /></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -124,12 +124,12 @@ I'm **Ali Sulman** (`alisulmanpro`), a **Full-Stack AI Developer** from Pakistan
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=alisulmanpro&count_private=true&show_icons=true&rank_icon=github&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1&icon_color=a78bfa&border_color=1e293b&border_radius=12&hide=issues,contribs&show=reviews,prs_merged" alt="Ali Sulman's GitHub stats" />
-  <img height="170" src="https://github-readme-stats-xi-seven-23.vercel.app/api/top-langs/?username=alisulmanpro&layout=compact&langs_count=8&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1&border_color=1e293b&border_radius=12" alt="Ali Sulman's top languages" />
+  <img height="170" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=alisulmanpro&count_private=true&show_icons=true&rank_icon=github&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1&icon_color=a78bfa&border_color=1e293b&border_radius=12&hide=issues,contribs&show=reviews,prs_merged" alt="Mohsin Raza's GitHub stats" />
+  <img height="170" src="https://github-readme-stats-xi-seven-23.vercel.app/api/top-langs/?username=alisulmanpro&layout=compact&langs_count=8&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1&border_color=1e293b&border_radius=12" alt="Mohsin Raza's top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy-ruddy.vercel.app/?username=alisulmanpro&theme=onedark&no-frame=true&no-bg=true&row=1&column=6&margin-w=12" alt="Ali Sulman's GitHub trophies" />
+  <img src="https://github-profile-trophy-ruddy.vercel.app/?username=alisulmanpro&theme=onedark&no-frame=true&no-bg=true&row=1&column=6&margin-w=12" alt="Mohsin Raza's GitHub trophies" />
 </p>
 
 <p align="center">
