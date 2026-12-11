@@ -1,223 +1,141 @@
-<!-- <div align="center">
-  <img width="1584" height="396" alt="Image" src="https://github.com/user-attachments/assets/ee588f39-3f9d-483f-8c79-a36bfa83b636" />
-</div> -->
+<!-- Profile README of Ali Sulman (alisulmanpro) — Full-Stack AI Developer -->
 
-<!-- Comment: Added a short HTML comment here as requested. -->
-
-<div align="left">
-
-# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> I'm Mohsin Raza
-
-### A passionate developer from Pakistan
-
-</div>
-
-## 🚀 About Me
-
-I am a software-focused Python developer with a strong interest in building
-practical and scalable applications. I work with Python, Django, and Machine
-Learning, and I prefer learning and teaching through real-world projects. My
-goal is to design clean, efficient solutions while continuously improving my
-skills in backend development and AI.
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=mohsin-raza9&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="Kiran1689" style="padding-right:20px;" />
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Ali Sulman — Full-Stack AI Developer | Next.js, FastAPI, Python ML" />
 </p>
 
-## 📚 Learning & Knowledge
+<h1 align="center">Hi 👋, I'm Ali Sulman</h1>
+<h3 align="center">Full-Stack AI Developer from Pakistan — AI Agents, RAG Chatbots &amp; AI-powered web apps with Next.js, FastAPI &amp; Python</h3>
 
-<div align="left">
-
-- 🌱 I'm currently learning **Machine Learning, Deep Learning**
-
-</div>
-
-## 💼 Work Experience
-
-| Company                              | Position                 | Duration          |
-| ------------------------------------ | ------------------------ | ----------------- |
-| Pakistan Artificial Intelligence Lab | Joiner Software Engineer | 2025-07 - Present |
-
-### Joiner Software Engineer at Pakistan Artificial Intelligence Lab
-
-_Narowal, Pakistan_
-
-Worked on Python-based projects with a focus on Machine Learning concepts, data
-processing, and practical AI applications.
-
-**Technologies:** python, pandas, numpy, seaborn, sciket-learn, django
-
-**Key Achievements:**
-
-- Instructor of web-development
-- Lab Assistant in Seminars
-- Admin Jobs
-
-### DPE at Systems Private Limited
-
-_Lahore, Pakistan_
-
-Handled document processing tasks with accuracy and attention to detail, supporting data management and operational workflows.
-
-
-## 🚀 Projects
-
-| Project              | Description                                                                                                                                                                                                                 | Links                                                                                                                                         |
-| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Email Spam Detection | Comprehensive collection of 100 Machine Learning projects covering Data Science, Deep Learning, and AI. This repository documents my journey from foundational statistics to advanced neural networks and model deployment. | [Live](https://email-classifier-1-n48kyj4vgqmhrxmedx8zrb.streamlit.app/) / [GitHub](https://github.com/mohsin-raza9/Email-Classifier-1)       |
-| House Price Predictions                     | An interactive web application that predicts real estate market values using a trained Scikit-Learn regression model. Built with Python and Streamlit. (Project 02 of #100ProjectsOfML)                                     | [Live](https://house-price-predictor-manknshbx9uja9jagw8s5a.streamlit.app/) / [GitHub](https://github.com/mohsin-raza9/house-price-predictor) |
-
-### Email Spam Detection
-
-<img width="1345" height="652" alt="Image" src="https://github.com/user-attachments/assets/11943d71-fb9c-4013-bf05-f649f3847a7e" />
-
-**Technologies Used:** python, pandas, sciket-learn, streamlit
-
-### House Price Predictions
-
-<img width="1345" height="652" alt="Image" src="https://github.com/user-attachments/assets/11943d71-fb9c-4013-bf05-f649f3847a7e" />
-
-**Technologies Used:** python, pandas, sciket-learn, streamlit
-
-## 🎓 Education
-
-| Institution                    | Degree    |
-| ------------------------------ | --------- | 
-| Virtual University of Pakistan | Bachelors | 
-
-### Bachelors in Software Engineering
-
-_Virtual University of Pakistan_
-
-Focused on software development fundamentals, problem solving, and practical
-application of programming concepts.
-
-## 📞 Contact & Links
-
-<div align="left">
-
-- 📫 How to reach me **mohsin-raza91470@gmail.com**
-
-</div>
-
-## ⚡ Fun Fact
-
-<div align="center">
-
-_I learn new concepts best by implementing them in real projects._
-
-</div>
-
-## 🌐 Connect with Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohsin-raza9)&nbsp;&nbsp;&nbsp;[![Twitter/X](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/https://x.com/mohsin-raza9)&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/https://www.linkedin.com/in/ali-sulman-077682374/)&nbsp;&nbsp;&nbsp;[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/alisu_1470/)
-
-</div>
-
-
-<h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ</h2> 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
-  <img align="left" alt="GIF description" src="./Skills_Animation_White.gif">
-</picture>
-
-<br />
-<br />
-
-### 💻 DevOps
-
-<img src="https://cdn.simpleicons.org/docker/2496ED?size=32" alt="Docker"  />
-
-### 💻 Software
-
-<img src="https://cdn.simpleicons.org/figma/F24E1E?size=32" alt="Figma"  />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/postman/FF6C37?size=32" alt="Postman"  />
-
-### 💻 Static Site Generators
-
-<img src="https://cdn.simpleicons.org/nextdotjs/fff?size=32" alt="Next.js"  />
-
-### 💻 Other
-
-<img src="https://cdn.simpleicons.org/git/F05032?size=32" alt="Git"  />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/linux/FCC624?size=32" alt="Linux"  />
-
-<h2 align="left">Current Learning</h2>
-<ul align="left">
-  <li>Advanced Python concepts and best practices</li>
-  <li>Machine Learning fundamentals and model building</li>
-  <li>Data preprocessing and feature engineering</li>
-  <li>Data preprocessing and feature engineering</li>
-</ul>
-
-<!--Trophies Section-->   
-<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 <p align="center">
-  <a href="https://github.com/mohsin-raza9">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=mohsin-raza9&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=mohsin-raza9&no-bg=true&row=2&column=6&margin-w=20&margin-h=20">
-      <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=mohsin-raza9&no-bg=true&no-frame=true&row=2&column=6&margin-w=20&margin-h=20">
-    </picture>
+  <img src="assets/typing.svg" width="700" alt="Ali Sulman: Full-Stack AI Developer, Next.js frontends, FastAPI and Django backends, Machine Learning" />
+</p>
+
+<p align="center">
+  <a href="https://alisulmanpro.vercel.app"><img src="https://img.shields.io/badge/Portfolio-alisulmanpro.vercel.app-234536?style=for-the-badge&logo=vercel&logoColor=white" alt="Ali Sulman's portfolio" /></a>
+  <a href="https://linkedin.com/in/ali-sulman-077682374/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Sulman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Ali Sulman on LinkedIn" /></a>
+  <a href="https://x.com/alisulmanpro"><img src="https://img.shields.io/badge/X-@alisulmanpro-000000?style=for-the-badge&logo=x&logoColor=white" alt="Ali Sulman on X" /></a>
+  <a href="https://instagram.com/alisu_1470/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ali Sulman on Instagram" /></a>
+  <a href="mailto:alisulmanpro1470@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ali Sulman" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=alisulmanpro&label=Profile%20Views&color=a78bfa&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Collaboration-22d3ee?style=flat-square" alt="Open to freelance and collaboration" />
+  <img src="https://img.shields.io/badge/Based%20in-Pakistan-f472b6?style=flat-square" alt="Based in Pakistan" />
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🌐 My Portfolio
+
+<p align="center">
+  <a href="https://alisulmanpro.vercel.app">
+    <img src="assets/portfolio-hero.jpg" width="100%" alt="Hero section of Ali Sulman's portfolio: 'I turn data into products people use', with his photo in front of a 3D neural sphere" />
   </a>
 </p>
-<p align="center">
-  <a href="https://github.com/daytonaio/daytona">
-    <img
-      src="https://api.vaunt.dev/v1/github/entities/mohsin-raza9/achievements?format=svg&limit=6"
-      width="400"
-    />
-  </a>
-</p>
-<br />
-<!--Github stats Table--> 
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
 
-<table width="100%">
+<p align="center">
+  <b>👉 <a href="https://alisulmanpro.vercel.app">alisulmanpro.vercel.app</a></b> — React + TypeScript, animated with Framer Motion
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🧠 About Me
+
+<img align="right" src="assets/about.svg" width="460" alt="Animated code editor introducing Ali Sulman" />
+
+I'm **Ali Sulman** (`alisulmanpro`), a **Full-Stack AI Developer** from Pakistan building **AI agents**, **RAG chatbots** and AI-powered web apps with Next.js, FastAPI and Python — from data pipelines and ML models to production-ready products.
+
+- 🏢 **Junior Software Engineer** at **Pakistan Artificial Intelligence Lab**
+- 🤖 Building ML systems and deploying them as real-time **FastAPI** services
+- ⚡ Crafting frontends with **Next.js**, **TypeScript** and **Tailwind CSS**
+- 🌱 Currently learning **Deep Learning**, **advanced NLP** and **MLOps**
+- 🤝 Open to collaborate on **open-source ML, NLP and backend** projects
+- 💬 Ask me about **Python, FastAPI, Django, Next.js, scikit-learn**
+
+<br clear="right" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 💼 Experience
+
+| 🏢 Company | 🧑‍💻 Role | 📍 Location | 📅 Duration |
+|:--|:--|:--|:--|
+| **Pakistan Artificial Intelligence Lab** | Junior Software Engineer | Narowal, Pakistan | Jul 2025 – Present |
+| **Systems Private Limited** | DPE — Document Processing | Lahore, Pakistan | Oct 2024 – Jun 2025 |
+
+<details>
+<summary><b>What I do at Pakistan Artificial Intelligence Lab</b></summary>
+<br />
+
+- Python & machine learning projects: data processing, model building and practical AI applications
+- Web development instructor and lab assistant in seminars
+- Stack: `Python` `pandas` `NumPy` `seaborn` `scikit-learn` `Django`
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 📌 Featured Gists
+
+<p align="center">
+  <a href="https://gist.github.com/alisulmanpro/273f14d3ec063963755b7a6e33e97f91"><img src="https://github.com/user-attachments/assets/c32e5cde-1b42-4baa-863d-283649e18c9f" width="49%" alt="Featured gist by Ali Sulman" /></a>
+  <a href="https://gist.github.com/alisulmanpro/7dd76433e34987b850cd005484b928eb"><img src="https://github.com/user-attachments/assets/6bb1f790-5a2d-4de0-8b33-da4fefdf6b8c" width="49%" alt="Featured gist by Ali Sulman" /></a>
+  <a href="https://gist.github.com/alisulmanpro/273f14d3ec063963755b7a6e33e97f91"><img src="https://github.com/user-attachments/assets/736e27bb-e7d4-4268-ad17-191407a668e5" width="49%" alt="Featured gist by Ali Sulman" /></a>
+  <a href="https://gist.github.com/alisulmanpro/7dd76433e34987b850cd005484b928eb"><img src="https://github.com/user-attachments/assets/fad2ca29-ce30-4108-bde5-b307b093b272" width="49%" alt="Featured gist by Ali Sulman" /></a>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🛠️ Tech Stack
+
+<table align="center">
   <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/mohsin-raza9">
-          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=mohsin-raza9&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/mohsin-raza9">
-          <img align="center" src="https://github-readme-streak-stats-mu-flame.vercel.app/?user=mohsin-raza9&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" />
-        </a>
-      </p>
+    <td align="center" width="170"><b>🤖 AI / ML</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>📊 Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" alt="Matplotlib" />
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
-      <p align="center">
-        <a href="https://github.com/mohsin-raza9/storyblok-mcp-server">
-          <img align="center" width="470" src="https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=mohsin-raza9&repo=storyblok-mcp-server&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Awesome-Dev-Portfolios" />
-        </a>
-      </p>
-    </td>
+    <td align="center"><b>⚙️ Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express,postgres,mysql,mongodb,supabase,prisma&theme=dark" alt="FastAPI, Django, Flask, Node.js, Express, PostgreSQL, MySQL, MongoDB, Supabase, Prisma" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🎨 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,redux,html,css&theme=dark" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS, Redux, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>☁️ DevOps &amp; Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,git,github,vercel,aws,gcp,azure,cloudflare,postman,figma&theme=dark" alt="Docker, Git, GitHub, Vercel, AWS, Google Cloud, Azure, Cloudflare, Postman, Figma" /></td>
   </tr>
 </table>
-<br />
-<!--Contribution Graph-->
-<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
-<div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsin-raza9&bg_color=220a28&&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=false" border-radius="15">
-</div>
----
 
-<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
-<!--STARTS_HERE_QUOTE_CARD-->
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 📈 GitHub Analytics
+
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+  <img height="170" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=alisulmanpro&count_private=true&show_icons=true&rank_icon=github&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1&icon_color=a78bfa&border_color=1e293b&border_radius=12&hide=issues,contribs&show=reviews,prs_merged" alt="Ali Sulman's GitHub stats" />
+  <img height="170" src="https://github-readme-stats-xi-seven-23.vercel.app/api/top-langs/?username=alisulmanpro&layout=compact&langs_count=8&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1&border_color=1e293b&border_radius=12" alt="Ali Sulman's top languages" />
 </p>
-<!--ENDS_HERE_QUOTE_CARD-->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer"/>
+  <img src="https://github-profile-trophy-ruddy.vercel.app/?username=alisulmanpro&theme=onedark&no-frame=true&no-bg=true&row=1&column=6&margin-w=12" alt="Ali Sulman's GitHub trophies" />
+</p>
+
+<p align="center">
+  <b>⭐ Let's build something with AI together — <a href="mailto:alisulmanpro1470@gmail.com">get in touch</a>!</b>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a78bfa,100:f472b6&height=110&section=footer" alt="" />
 </p>
